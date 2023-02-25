@@ -1,6 +1,7 @@
 Welcome!
 
 To use Nginx with Docker, you first need to create a Dockerfile to specify the container configuration. In this file, you can specify the base image to use, copy any necessary files to the container, and set the necessary environment variables.
+![image](https://user-images.githubusercontent.com/126193839/221335048-e9e29a95-fec1-42f9-9f25-f2751f59e0cc.png)
 
 After creating a Dockerfile, you can use Docker CLI to build a container. After building the container, you can use Docker CLI to run it, which will start the Nginx web server in the container.
 
