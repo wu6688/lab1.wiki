@@ -2,8 +2,7 @@ Welcome!
 
 Installing and running nginx typically involves the following steps:
 
-Install nginx:
-1.
+1.Install nginx:
 On Ubuntu or Debian: sudo apt-get install nginx
 On CentOS or Fedora: sudo yum install nginx
 On macOS: brew install nginx
