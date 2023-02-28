@@ -61,6 +61,10 @@ select the checkboxes in front of the task name you added, and press the complet
 then can see the Completed task list below.
 ![image](https://user-images.githubusercontent.com/126193839/221730893-969a00c1-4542-493a-9d5e-b655387bd32f.png)
 
-Here is the screenshot of the source code
+
+Here is the screenshot of the source code：
+Folder structure
+![image](https://user-images.githubusercontent.com/126193839/221742316-5bf934d9-40af-4062-a85a-7a9115bc7b61.png)
+
 ![image](https://user-images.githubusercontent.com/126193839/221731712-93f9b3b8-a55f-4659-92a3-12fca0940306.png)
 
