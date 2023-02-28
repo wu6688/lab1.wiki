@@ -15,7 +15,7 @@ In short, using Nginx with Docker involves creating Dockerfile, building contain
 
 Here are the screenshots of our todo app interface:
 
-Enter the name of new tasks in the input box and click "add Task" button. 
+Enter the name of new tasks in the text box and click "add Task" button. 
 ![image](https://user-images.githubusercontent.com/126193839/221729077-3f479b49-6ba3-4a4c-be4c-e340e460d611.png)
  
 
