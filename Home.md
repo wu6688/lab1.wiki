@@ -72,7 +72,10 @@ nginx conf file
 
 ![image](https://user-images.githubusercontent.com/126193839/221742700-e60ecbd5-b81a-4e96-9fff-39a5d312105a.png)
 
+dockerfile for nginx to create the container
+
+![image](https://user-images.githubusercontent.com/126193839/221742853-8e559375-e37f-4948-bc06-1157e5cf3055.png)
 
 
-![image](https://user-images.githubusercontent.com/126193839/221731712-93f9b3b8-a55f-4659-92a3-12fca0940306.png)
+
 
