@@ -84,6 +84,16 @@ Docker ignores files. ignoring node_modules directory since they are installed o
 
 ![image](https://user-images.githubusercontent.com/126193839/221743057-e57e92c3-cc93-46da-93f0-48fb9e61d054.png)
 
+Moving them there would take longer and be less consistent. The apps HTML files, with imbedded templating js code. using EJS
 
+![image](https://user-images.githubusercontent.com/126193839/221743209-6020e265-2f0e-4f8b-a312-048e9a4f4850.png)
+
+The backend of the app using node.js
+
+![image](https://user-images.githubusercontent.com/126193839/221743283-398da5eb-a65b-40cc-85c3-b7295bebb4d8.png)
+
+And lastly the docker-compose file. Creates the two containers and gets them running using the specified directory (Docker finds the DockerFiles within them and runs the DockerFile on its own).
+
+![image](https://user-images.githubusercontent.com/126193839/221743352-09a44c4f-0056-421b-aacb-40886fe23a08.png)
 
 
