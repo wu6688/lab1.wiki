@@ -13,8 +13,9 @@ To access the Nginx web server from outside the container, you need to expose th
 In short, using Nginx with Docker involves creating Dockerfile, building containers, running container, and exposing container ports to host systems. With this setting, you can use Nginx to provide web content in a container environment.
 
 Here are the screenshots of our todo app interface:
-![image](https://user-images.githubusercontent.com/126193839/221729077-3f479b49-6ba3-4a4c-be4c-e340e460d611.png)
 Enter the name of new tasks in the input box and click "add Task" button. 
+![image](https://user-images.githubusercontent.com/126193839/221729077-3f479b49-6ba3-4a4c-be4c-e340e460d611.png)
+ 
 
 select the checkboxes in front of the task name you added, and press the completed button.
 ![image](https://user-images.githubusercontent.com/126193839/221730966-573c4764-3f29-4054-a9ca-476a011de34d.png)
