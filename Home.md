@@ -68,6 +68,10 @@ Folder structure
 
 ![image](https://user-images.githubusercontent.com/126193839/221742316-5bf934d9-40af-4062-a85a-7a9115bc7b61.png)
 
+nginx conf file
+
+![image](https://user-images.githubusercontent.com/126193839/221742700-e60ecbd5-b81a-4e96-9fff-39a5d312105a.png)
+
 
 
 ![image](https://user-images.githubusercontent.com/126193839/221731712-93f9b3b8-a55f-4659-92a3-12fca0940306.png)
