@@ -1,6 +1,7 @@
 Welcome!
 
 Installing and running nginx typically involves the following steps:
+
 1.
 Install nginx:
 On Ubuntu or Debian: sudo apt-get install nginx
