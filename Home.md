@@ -72,9 +72,17 @@ nginx conf file
 
 ![image](https://user-images.githubusercontent.com/126193839/221742700-e60ecbd5-b81a-4e96-9fff-39a5d312105a.png)
 
-dockerfile for nginx to create the container
+Dockerfile for nginx to create the container
 
 ![image](https://user-images.githubusercontent.com/126193839/221742853-8e559375-e37f-4948-bc06-1157e5cf3055.png)
+
+Docker file for the node.js app. with comments
+
+![image](https://user-images.githubusercontent.com/126193839/221742963-7aaa77f8-e94a-4a68-857d-e9b37795136f.png)
+
+Docker ignores files. ignoring node_modules directory since they are installed once the app is on the container using npm install.
+
+![image](https://user-images.githubusercontent.com/126193839/221743057-e57e92c3-cc93-46da-93f0-48fb9e61d054.png)
 
 
 
